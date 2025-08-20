@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Kritzeln</title>
+    <meta name="viewport" content="width=device-width">
+    <link rel="stylesheet" href="css/login.css">
+</head>
+
+<body>
+<div class="login-container">
+    <h2>Willkommen</h2>
+    <form action="/login" method="post">
+        <label>
+            <input type="text" id="username" name="username" placeholder="Benutzername" required>
+        </label>
+        <label>
+            <input type="password" id="password" name="password" placeholder="Passwort" required>
+        </label>
+        <div style="display: flex; justify-content: space-between;">
+            <button type="button" id="loginBtn" class="login-btn">Login</button>
+            <button type="button" class="register-btn" id="registerBtn">Registrieren</button>
+        </div>
+    </form>
+</div>
+<script type="text/javascript" src="js/config.js"></script>
+<script type="text/javascript" src="js/login.js"></script>
+</body>
+</html>

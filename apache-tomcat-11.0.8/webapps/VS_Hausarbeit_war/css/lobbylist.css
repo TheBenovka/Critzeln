@@ -1,0 +1,149 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.lobby-container {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 400px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+h1, h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.room-section {
+    margin-bottom: 2rem;
+}
+
+#roomList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#roomList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f9f9f9;
+    padding: 0.6rem 0.8rem;
+    margin-bottom: 0.5rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+#roomList button {
+    background-color: #2196F3;
+    color: white;
+    border: none;
+    padding: 0.4rem 0.8rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+#roomList button:hover {
+    background-color: #1976D2;
+}
+
+#createRoomBtn {
+    width: 100%;
+    padding: 0.6rem;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+#createRoomBtn:hover {
+    background-color: #45a049;
+}
+
+/* Dialog Styling */
+dialog#createRoomDialog {
+    border: none;
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    max-width: 300px;
+    width: 90%;
+    font-family: inherit;
+}
+
+#createRoomDialog input {
+    width: 100%;
+    padding: 0.5rem;
+    margin-top: 0.5rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.dialog-buttons {
+    display: flex;
+    justify-content: space-between;
+}
+
+.dialog-buttons button {
+    flex: 1;
+    padding: 0.5rem;
+    margin: 0 0.25rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+#cancelDialogBtn {
+    background-color: #ccc;
+}
+
+#cancelDialogBtn:hover {
+    background-color: #b3b3b3;
+}
+
+#createRoomConfirmBtn {
+    background-color: #4CAF50;
+    color: white;
+}
+
+#createRoomConfirmBtn:hover {
+    background-color: #45a049;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: flex-start;
+    padding: 1rem;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+#logoutBtn {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 0.6rem 1.5rem;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#logoutBtn:hover {
+    background-color: #c0392b;
+}

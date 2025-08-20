@@ -1,0 +1,59 @@
+syntax = "proto3";
+
+option java_package = "de.hsos.vs.grpc";
+option java_outer_classname = "PlayerProto";
+
+service PlayerService {
+  rpc CheckPlayerExists (PlayerNameRequest) returns (ExistsResponse);
+  rpc VerifyLogin (LoginRequest) returns (LoginResponse);
+  rpc RegisterPlayer (RegisterRequest) returns (RegisterResponse);
+  rpc GetHashedPassword (HPasswordRequest) returns (HPasswordResponse);
+  rpc addWinForPlayer (PWinRequest) returns (PWinResponse);
+  //TODO: rpc <Methodenname> (request) return (response) dann clean comile mvn
+}
+
+message HPasswordRequest {
+  string name = 1;
+}
+
+message HPasswordResponse {
+  bool success = 1;
+  string password = 2;
+}
+
+
+message RegisterRequest {
+  string name = 1;
+  string password = 2;
+}
+
+message RegisterResponse {
+  bool success = 1;
+  string message = 2;
+}
+
+message PlayerNameRequest {
+  string name = 1;
+}
+
+message ExistsResponse {
+  bool exists = 1;
+}
+
+message LoginRequest {
+  string name = 1;
+  string password = 2;
+}
+
+message LoginResponse {
+  bool success = 1;
+  string message = 2;
+}
+
+message PWinRequest {
+  string name = 1;
+}
+
+message PWinResponse {
+  string message = 1;
+}

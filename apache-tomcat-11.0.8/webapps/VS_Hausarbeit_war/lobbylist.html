@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Lobbyliste</title>
+  <meta name="viewport" content="width=device-width">
+  <link rel="stylesheet" href="css/lobbylist.css">
+</head>
+
+<body>
+<div class="top-bar">
+  <button id="logoutBtn">Logout</button>
+</div>
+
+<div class="lobby-container">
+  <h1>Spiel Lobby</h1>
+
+  <div class="room-section">
+    <h2>Verfügbare Räume</h2>
+    <ul id="roomList">
+    </ul>
+  </div>
+
+  <button id="createRoomBtn">+ Raum erstellen</button>
+</div>
+
+<dialog id="createRoomDialog">
+  <form method="dialog">
+    <label for="roomNameInput">Raumname:</label>
+    <input type="text" id="roomNameInput" required />
+    <div class="dialog-buttons">
+      <button id="createRoomConfirmBtn" type="submit">Erstellen</button>
+      <button id="cancelDialogBtn" type="button">Abbrechen</button>
+    </div>
+  </form>
+</dialog>
+<script type="text/javascript" src="js/config.js"></script>
+<script type="text/javascript" src="js/lobbylist.js"></script>
+
+</body>
+</html>

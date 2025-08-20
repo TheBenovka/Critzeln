@@ -1,0 +1,213 @@
+/*
+// Diese Klasse wurde von ChatGPT generiert und nur gering verändert
+*/
+
+/* Allgemein */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container */
+.main-container {
+    width: 90%; /* angepasst von max-width: 1200px */
+    margin: 2rem auto;
+    background-color: white;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    padding: 1rem;
+}
+
+/* Top-Bar */
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #4CAF50;
+    color: white;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+    text-align: center;
+    gap: 2rem;
+}
+
+.round-info {
+    font-weight: bold;
+}
+
+.gamestatus {
+    flex-grow: 1;
+    text-align: center;
+}
+
+.gamestatus h2 {
+    margin: 0;
+}
+
+/* Layout */
+.game-layout {
+    display: flex;
+    gap: 1rem;
+}
+
+/* Sidebars (links & rechts gleich gestylt) */
+.sidebar {
+    flex: 1;
+    min-width: 200px;
+    max-width: 250px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    padding: 1rem;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.sidebar h3 {
+    text-align: center;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+}
+
+.sidebar ul li {
+    padding: 0.5rem;
+    background-color: #fff;
+    margin-bottom: 0.5rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    text-align: center;
+    width: 100%;
+}
+
+/* Whiteboard Bereich */
+.whiteboard-container {
+    flex-grow: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fafafa;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.05);
+}
+
+.whiteboard-container h2 {
+    margin-bottom: 1rem;
+}
+
+/* Overlay */
+.overlay {
+    position: absolute;
+    top: 0; left: 0;
+    width: 50%;
+    height: 50%;
+    background: rgba(0, 0, 0, 0.6);
+    display: none; /* wird durch JS ein/aus geschaltet */
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+.overlay-content {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+#wordButtonsContainer button {
+    margin: 5px;
+    padding: 8px 15px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Canvas */
+canvas {
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    background-color: white;
+    margin-bottom: 1rem;
+}
+
+/* Tool Buttons */
+#toolButtons {
+    display: flex;
+    gap: 1rem;
+}
+
+.iconButtons {
+    font-size: 1.5rem;
+    padding: 0.5rem 0.8rem;
+    background-color: #e0e0e0;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.iconButtons:hover {
+    background-color: #d5d5d5;
+}
+
+/* Wort-Raten Bereich */
+.sidebar.right input[type="text"],
+.sidebar.right button {
+    width: 100%;
+    padding: 0.5rem;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+.sidebar.right button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.sidebar.right button:hover {
+    background-color: #45a049;
+}
+
+.backToLobbylistBtn {
+    background-color: #FFFFFF;
+    color: black;
+    border: none;
+    padding: 0.6rem 1.5rem;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Responsives Verhalten */
+@media (max-width: 900px) {
+    .game-layout {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .sidebar {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .whiteboard-container {
+        width: 100%;
+    }
+}

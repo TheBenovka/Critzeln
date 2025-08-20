@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Kritzeln</title>
+    <meta name="viewport" content="width=device-width">
+    <link rel="stylesheet" href="css/gameRoom.css">
+</head>
+<body>
+<div class="main-container">
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <button class="backToLobbylistBtn" id="backToLobbylistBtn">Zurück</button>
+        <div class="timer" id="timer">00:00</div>
+        <div class="space" id="space"> - </div>
+        <div class="round-info" id="roundInfo">Runde 0/0</div>
+        <div class="gamestatus">
+            <h2 id="gameStatus">Warte...</h2>
+        </div>
+        <div class="current-player" id="playerName">Spieler: Spieler</div>
+    </div>
+
+    <div class="game-layout">
+        <div class="sidebar left">
+            <h3>Spieler</h3>
+            <ul id="playerList">
+            </ul>
+        </div>
+
+        <div class="whiteboard-container">
+            <canvas id="myCanvas" width="900" height="500"></canvas>
+
+            <div id="wordSelectionOverlay" class="overlay">
+                <div class="overlay-content">
+                    <h3 id="wordSelectionHeader">Wähle ein Wort</h3>
+                    <div id="wordButtonsContainer"></div>
+                </div>
+            </div>
+
+            <div id="toolButtons">
+                <button id="pencilBtn" class="iconButtons">✏️</button>
+                <button id="eraserBtn" class="iconButtons">🧽</button>
+            </div>
+        </div>
+
+        <div class="sidebar right">
+            <h3>Wort raten</h3>
+            <input type="text" id="guessWordInput" placeholder="erate das Wort...">
+            <button onclick="submitWordGuess()">Absenden</button>
+        </div>
+
+    </div>
+</div>
+<script type="text/javascript" src="js/config.js"></script>
+<!--<script type="text/javascript" src="js/gameRoom.js"></script>-->
+<script type="text/javascript" src="js/grManager.js"></script>
+<script type="text/javascript" src="js/grCanvasElements.js"></script>
+<script type="text/javascript" src="js/grViewUpdateElements.js"></script>
+<script type="text/javascript" src="js/grUtils.js"></script>
+</body>
+</html>
